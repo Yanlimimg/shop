@@ -1,0 +1,63 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Spring Boot
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+
+# Database
+*.sql
+
+# Compiled source
+*.class
+*.o
+*.so
+
+# Packages
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Gradle
+.gradle/
+build/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# IntelliJ IDEA
+*.iml
+*.iws
+out/
